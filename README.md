@@ -74,3 +74,6 @@ node --test tests/*.test.cjs
 
 검사 범위와 브라우저 검증의 한계는 [tests/README.md](./tests/README.md)에 정리했습니다.
 
+## 라이선스
+
+웹소설 뷰어의 자체 작성 코드와 테스트 코드는 [MIT 라이선스](LICENSE)로 제공합니다. 소설 본문과 표지·이미지·브랜드 자산은 이 MIT 적용에서 제외합니다. 구체적인 파일별 범위는 [라이선스 적용 범위](LICENSE-SCOPE.md)를 확인해 주세요.
